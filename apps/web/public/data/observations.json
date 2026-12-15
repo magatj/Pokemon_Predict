@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:28:21Z",
+  "generatedAt": "2026-12-15T09:37:27Z",
   "observations": [
     {
       "availability": "NOT_AVAILABLE",
@@ -1822,6 +1822,22 @@
       "product": null,
       "purchaseConfirmed": false,
       "retailer": "Safeway",
+      "source": "PUBLIC_WEB",
+      "sourceUrl": "https://pokemonmap.com/"
+    },
+    {
+      "availability": "NOT_AVAILABLE",
+      "confidence": 0.65,
+      "evidenceClass": "COMMUNITY_TIMESTAMPED",
+      "id": "73e0cc5c8eb6d5beb9e2bc8ae90c94a3",
+      "locationText": "31217 Pacific Hwy S, Federal Way, WA",
+      "machineId": null,
+      "machineMatchConfidence": 0.0,
+      "observedAt": "2026-12-14T16:03:06Z",
+      "postedAt": "2026-12-14T16:03:06Z",
+      "product": null,
+      "purchaseConfirmed": false,
+      "retailer": "H Mart",
       "source": "PUBLIC_WEB",
       "sourceUrl": "https://pokemonmap.com/"
     }
