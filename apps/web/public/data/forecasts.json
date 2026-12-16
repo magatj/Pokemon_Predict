@@ -50,21 +50,21 @@
         "weekdayHitRate": {},
         "weekdayHourHitRate": {}
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "rec6hmX1D2NKNAa62",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -72,11 +72,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -100,10 +100,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -133,10 +133,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -146,7 +146,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -162,20 +162,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -191,20 +191,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -220,20 +220,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -249,20 +249,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -278,20 +278,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -307,20 +307,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -336,15 +336,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -371,7 +371,7 @@
         },
         "interval": null,
         "lastKnownStatus": {
-          "ageHours": 1484.1,
+          "ageHours": 1491.1,
           "availability": "NOT_AVAILABLE",
           "evidenceClass": "COMMUNITY_TIMESTAMPED",
           "observedAt": "2026-10-15T20:44:29Z",
@@ -385,9 +385,9 @@
         "meanMatchConfidence": 1.0,
         "meanSourceConfidence": 0.65,
         "minutePattern": null,
-        "minutesSinceLastAvailable": 306263.0,
-        "minutesSinceLastNotAvailable": 89043.4,
-        "minutesSinceLastPositive": 306263.0,
+        "minutesSinceLastAvailable": 306685.3,
+        "minutesSinceLastNotAvailable": 89465.6,
+        "minutesSinceLastPositive": 306685.3,
         "minutesSinceLastPurchase": null,
         "minutesSinceSuspectedRestock": null,
         "nearby": {
@@ -416,21 +416,21 @@
           "6:17": 1.0
         }
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "recYObHvIXSety8F8",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -438,11 +438,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -466,10 +466,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -499,10 +499,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -512,7 +512,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -528,20 +528,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -557,20 +557,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -586,20 +586,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -615,20 +615,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -644,20 +644,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -673,20 +673,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -702,15 +702,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -736,7 +736,7 @@
         },
         "interval": null,
         "lastKnownStatus": {
-          "ageHours": 739.1,
+          "ageHours": 746.1,
           "availability": "NOT_AVAILABLE",
           "evidenceClass": "COMMUNITY_TIMESTAMPED",
           "observedAt": "2026-11-15T21:42:57Z",
@@ -751,7 +751,7 @@
         "meanSourceConfidence": 0.65,
         "minutePattern": null,
         "minutesSinceLastAvailable": null,
-        "minutesSinceLastNotAvailable": 44344.9,
+        "minutesSinceLastNotAvailable": 44767.1,
         "minutesSinceLastPositive": null,
         "minutesSinceLastPurchase": null,
         "minutesSinceSuspectedRestock": null,
@@ -771,7 +771,7 @@
         "observationCount": 1,
         "positiveCount": 0,
         "purchaseCount": 0,
-        "totalWeight": 0.0089,
+        "totalWeight": 0.0086,
         "weekdayHitRate": {
           "6": 0.0
         },
@@ -779,21 +779,21 @@
           "6:13": 0.0
         }
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "reczMH2OpSZ8uPBrp",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -801,11 +801,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -829,10 +829,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -862,10 +862,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -875,7 +875,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -891,20 +891,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -920,20 +920,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -949,20 +949,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -978,20 +978,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -1007,20 +1007,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1036,20 +1036,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1065,15 +1065,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -1099,7 +1099,7 @@
         },
         "interval": null,
         "lastKnownStatus": {
-          "ageHours": 7528.2,
+          "ageHours": 7535.2,
           "availability": "NOT_AVAILABLE",
           "evidenceClass": "COMMUNITY_TIMESTAMPED",
           "observedAt": "2026-02-06T00:35:37Z",
@@ -1114,7 +1114,7 @@
         "meanSourceConfidence": 0.65,
         "minutePattern": null,
         "minutesSinceLastAvailable": null,
-        "minutesSinceLastNotAvailable": 451692.3,
+        "minutesSinceLastNotAvailable": 452114.5,
         "minutesSinceLastPositive": null,
         "minutesSinceLastPurchase": null,
         "minutesSinceSuspectedRestock": null,
@@ -1142,21 +1142,21 @@
           "3:16": 0.0
         }
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "recNV8fRPmce3gojW",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -1164,11 +1164,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -1192,10 +1192,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -1225,10 +1225,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -1238,7 +1238,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1254,20 +1254,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1283,20 +1283,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1312,20 +1312,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1341,20 +1341,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -1370,20 +1370,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1399,20 +1399,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1428,15 +1428,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -1490,21 +1490,21 @@
         "weekdayHitRate": {},
         "weekdayHourHitRate": {}
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "recSpV6YcTTtJTpa7",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -1512,11 +1512,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -1540,10 +1540,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -1573,10 +1573,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -1586,7 +1586,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1602,20 +1602,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1631,20 +1631,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1660,20 +1660,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1689,20 +1689,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -1718,20 +1718,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1747,20 +1747,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1776,15 +1776,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -1838,21 +1838,21 @@
         "weekdayHitRate": {},
         "weekdayHourHitRate": {}
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "recDRDzItBxXkjJTy",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -1860,11 +1860,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -1888,10 +1888,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -1921,10 +1921,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -1934,7 +1934,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1950,20 +1950,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -1979,20 +1979,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2008,20 +2008,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2037,20 +2037,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -2066,20 +2066,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2095,20 +2095,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2124,15 +2124,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -2158,7 +2158,7 @@
         },
         "interval": null,
         "lastKnownStatus": {
-          "ageHours": 5224.3,
+          "ageHours": 5231.3,
           "availability": "AVAILABLE",
           "evidenceClass": "COMMUNITY_TIMESTAMPED",
           "observedAt": "2026-05-13T00:32:09Z",
@@ -2172,9 +2172,9 @@
         "meanMatchConfidence": 1.0,
         "meanSourceConfidence": 0.65,
         "minutePattern": null,
-        "minutesSinceLastAvailable": 313455.7,
+        "minutesSinceLastAvailable": 313877.9,
         "minutesSinceLastNotAvailable": null,
-        "minutesSinceLastPositive": 313455.7,
+        "minutesSinceLastPositive": 313877.9,
         "minutesSinceLastPurchase": null,
         "minutesSinceSuspectedRestock": null,
         "nearby": {
@@ -2201,21 +2201,21 @@
           "1:17": 1.0
         }
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "recVYWXIOZFAuR6qt",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -2223,11 +2223,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -2251,10 +2251,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -2284,10 +2284,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -2297,7 +2297,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2313,20 +2313,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2342,20 +2342,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2371,20 +2371,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2400,20 +2400,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -2429,20 +2429,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2458,20 +2458,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2487,15 +2487,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -2549,21 +2549,21 @@
         "weekdayHitRate": {},
         "weekdayHourHitRate": {}
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "rec5ierZUGzMxwT1i",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -2571,11 +2571,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -2599,10 +2599,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -2632,10 +2632,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -2645,7 +2645,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2661,20 +2661,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2690,20 +2690,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2719,20 +2719,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2748,20 +2748,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -2777,20 +2777,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2806,20 +2806,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -2835,15 +2835,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -2897,21 +2897,21 @@
         "weekdayHitRate": {},
         "weekdayHourHitRate": {}
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "rec5Dr0p20HFkMQQW",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -2919,11 +2919,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -2947,10 +2947,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -2980,10 +2980,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -2993,7 +2993,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3009,20 +3009,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3038,20 +3038,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3067,20 +3067,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3096,20 +3096,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -3125,20 +3125,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3154,20 +3154,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3183,15 +3183,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -3245,21 +3245,21 @@
         "weekdayHitRate": {},
         "weekdayHourHitRate": {}
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "recsdam4nxLQLFEze",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -3267,11 +3267,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -3295,10 +3295,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -3328,10 +3328,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -3341,7 +3341,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3357,20 +3357,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3386,20 +3386,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3415,20 +3415,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3444,20 +3444,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -3473,20 +3473,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3502,20 +3502,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3531,15 +3531,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -3593,21 +3593,21 @@
         "weekdayHitRate": {},
         "weekdayHourHitRate": {}
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "recTc5NuQKDA66RV9",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -3615,11 +3615,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -3643,10 +3643,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -3676,10 +3676,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -3689,7 +3689,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3705,20 +3705,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3734,20 +3734,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3763,20 +3763,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3792,20 +3792,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -3821,20 +3821,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3850,20 +3850,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -3879,15 +3879,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -3941,21 +3941,21 @@
         "weekdayHitRate": {},
         "weekdayHourHitRate": {}
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "recdDsMc0U3XlHmdj",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -3963,11 +3963,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -3991,10 +3991,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -4024,10 +4024,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -4037,7 +4037,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4053,20 +4053,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4082,20 +4082,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4111,20 +4111,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4140,20 +4140,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -4169,20 +4169,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4198,20 +4198,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4227,15 +4227,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -4289,21 +4289,21 @@
         "weekdayHitRate": {},
         "weekdayHourHitRate": {}
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "recURNyhKwDrZsDGG",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -4311,11 +4311,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -4339,10 +4339,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -4372,10 +4372,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -4385,7 +4385,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4401,20 +4401,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4430,20 +4430,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4459,20 +4459,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4488,20 +4488,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -4517,20 +4517,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4546,20 +4546,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4575,15 +4575,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -4637,21 +4637,21 @@
         "weekdayHitRate": {},
         "weekdayHourHitRate": {}
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "rec1u8cRmzJiJsdeS",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -4659,11 +4659,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -4687,10 +4687,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -4720,10 +4720,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -4733,7 +4733,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4749,20 +4749,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4778,20 +4778,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4807,20 +4807,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4836,20 +4836,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -4865,20 +4865,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4894,20 +4894,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -4923,15 +4923,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -4985,21 +4985,21 @@
         "weekdayHitRate": {},
         "weekdayHourHitRate": {}
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "recbcwbwRADJNCFrJ",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -5007,11 +5007,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -5035,10 +5035,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -5068,10 +5068,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -5081,7 +5081,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -5097,20 +5097,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -5126,20 +5126,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -5155,20 +5155,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -5184,20 +5184,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -5213,20 +5213,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -5242,20 +5242,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -5271,15 +5271,15 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     },
@@ -5333,21 +5333,21 @@
         "weekdayHitRate": {},
         "weekdayHourHitRate": {}
       },
-      "generatedAt": "2026-12-16T16:47:52Z",
+      "generatedAt": "2026-12-16T23:50:05Z",
       "machineId": "rec9EIDVfntkPNLoJ",
       "minimumObservations": 8,
       "networkPrior": {
-        "baseRate": 0.1582,
+        "baseRate": 0.1587,
         "bestHour": 16,
         "bestHourRate": 0.4615,
         "hourRate": {
           "11": 0.1111,
           "12": 0.1,
-          "14": 0.1911,
+          "14": 0.1922,
           "15": 0.125,
           "16": 0.4615,
           "18": 0.0909,
-          "8": 0.0867
+          "8": 0.089
         },
         "machineCount": 101,
         "positiveCount": 19,
@@ -5355,11 +5355,11 @@
         "sampleCount": 108,
         "scope": "REGIONAL",
         "weekdayRate": {
-          "0": 0.0453,
+          "0": 0.0466,
           "1": 0.1667,
           "2": 0.2667,
           "3": 0.1176,
-          "4": 0.2034,
+          "4": 0.2018,
           "5": 0.0714,
           "6": 0.2381
         }
@@ -5383,10 +5383,10 @@
             "scope": "REGIONAL"
           }
         },
-        "horizonScale": 0.562,
+        "horizonScale": 0.9869,
         "localTime": "16:00",
-        "minutesAhead": 432.1,
-        "probability": 0.2265,
+        "minutesAhead": 9.9,
+        "probability": 0.35,
         "rawScore": 0.4031,
         "sampleScale": 0.0,
         "sourceScale": 0.0,
@@ -5416,10 +5416,10 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.562,
+          "horizonScale": 0.9869,
           "localTime": "16:00",
-          "minutesAhead": 432.1,
-          "probability": 0.2265,
+          "minutesAhead": 9.9,
+          "probability": 0.35,
           "rawScore": 0.4031,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
@@ -5429,7 +5429,7 @@
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -5445,20 +5445,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.984,
-          "localTime": "09:00",
-          "minutesAhead": 12.1,
-          "probability": 0.1877,
-          "rawScore": 0.1907,
+          "horizonScale": 0.911,
+          "localTime": "17:00",
+          "minutesAhead": 69.9,
+          "probability": 0.1741,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T18:00:00Z",
-          "windowStart": "2026-12-16T17:00:00Z"
+          "windowEnd": "2026-12-17T02:00:00Z",
+          "windowStart": "2026-12-17T01:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -5474,20 +5474,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.9083,
-          "localTime": "10:00",
-          "minutesAhead": 72.1,
-          "probability": 0.1733,
-          "rawScore": 0.1907,
+          "horizonScale": 0.7763,
+          "localTime": "19:00",
+          "minutesAhead": 189.9,
+          "probability": 0.1484,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T19:00:00Z",
-          "windowStart": "2026-12-16T18:00:00Z"
+          "windowEnd": "2026-12-17T04:00:00Z",
+          "windowStart": "2026-12-17T03:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.2138
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -5503,20 +5503,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6596,
-          "localTime": "14:00",
-          "minutesAhead": 312.1,
-          "probability": 0.141,
-          "rawScore": 0.2138,
+          "horizonScale": 0.7166,
+          "localTime": "20:00",
+          "minutesAhead": 249.9,
+          "probability": 0.1369,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T23:00:00Z",
-          "windowStart": "2026-12-16T22:00:00Z"
+          "windowEnd": "2026-12-17T05:00:00Z",
+          "windowStart": "2026-12-17T04:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1907
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -5532,20 +5532,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.7145,
-          "localTime": "13:00",
-          "minutesAhead": 252.1,
-          "probability": 0.1363,
-          "rawScore": 0.1907,
+          "horizonScale": 0.6615,
+          "localTime": "21:00",
+          "minutesAhead": 309.9,
+          "probability": 0.1264,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T22:00:00Z",
-          "windowStart": "2026-12-16T21:00:00Z"
+          "windowEnd": "2026-12-17T06:00:00Z",
+          "windowStart": "2026-12-17T05:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1578
+            "network_rate": 0.1436
           },
           "explanation": {
             "reasons": [
@@ -5561,20 +5561,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.8385,
-          "localTime": "11:00",
-          "minutesAhead": 132.1,
-          "probability": 0.1323,
-          "rawScore": 0.1578,
+          "horizonScale": 0.841,
+          "localTime": "18:00",
+          "minutesAhead": 129.9,
+          "probability": 0.1208,
+          "rawScore": 0.1436,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T20:00:00Z",
-          "windowStart": "2026-12-16T19:00:00Z"
+          "windowEnd": "2026-12-17T03:00:00Z",
+          "windowStart": "2026-12-17T02:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.15
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -5590,20 +5590,20 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.774,
-          "localTime": "12:00",
-          "minutesAhead": 192.1,
-          "probability": 0.1161,
-          "rawScore": 0.15,
+          "horizonScale": 0.6107,
+          "localTime": "22:00",
+          "minutesAhead": 369.9,
+          "probability": 0.1167,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-16T21:00:00Z",
-          "windowStart": "2026-12-16T20:00:00Z"
+          "windowEnd": "2026-12-17T07:00:00Z",
+          "windowStart": "2026-12-17T06:00:00Z"
         },
         {
           "basis": "NETWORK",
           "components": {
-            "network_rate": 0.1675
+            "network_rate": 0.1911
           },
           "explanation": {
             "reasons": [
@@ -5619,18 +5619,18 @@
               "scope": "REGIONAL"
             }
           },
-          "horizonScale": 0.6089,
-          "localTime": "15:00",
-          "minutesAhead": 372.1,
-          "probability": 0.102,
-          "rawScore": 0.1675,
+          "horizonScale": 0.5637,
+          "localTime": "23:00",
+          "minutesAhead": 429.9,
+          "probability": 0.1077,
+          "rawScore": 0.1911,
           "sampleScale": 0.0,
           "sourceScale": 0.0,
-          "windowEnd": "2026-12-17T00:00:00Z",
-          "windowStart": "2026-12-16T23:00:00Z"
+          "windowEnd": "2026-12-17T08:00:00Z",
+          "windowStart": "2026-12-17T07:00:00Z"
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-16T16:47:52Z"
+  "generatedAt": "2026-12-16T23:50:05Z"
 }
