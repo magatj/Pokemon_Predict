@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:57:39Z",
+  "generatedAt": "2026-12-20T21:11:58Z",
   "observations": [
     {
       "availability": "NOT_AVAILABLE",
@@ -1838,6 +1838,22 @@
       "product": null,
       "purchaseConfirmed": false,
       "retailer": "H Mart",
+      "source": "PUBLIC_WEB",
+      "sourceUrl": "https://pokemonmap.com/"
+    },
+    {
+      "availability": "NOT_AVAILABLE",
+      "confidence": 0.65,
+      "evidenceClass": "COMMUNITY_TIMESTAMPED",
+      "id": "771ac71858e1a5cc683dd40d55ba7738",
+      "locationText": "201 NE State Route 300, Belfair, WA",
+      "machineId": null,
+      "machineMatchConfidence": 0.35,
+      "observedAt": "2026-12-20T21:08:23Z",
+      "postedAt": "2026-12-20T21:08:23Z",
+      "product": null,
+      "purchaseConfirmed": false,
+      "retailer": "QFC",
       "source": "PUBLIC_WEB",
       "sourceUrl": "https://pokemonmap.com/"
     }
