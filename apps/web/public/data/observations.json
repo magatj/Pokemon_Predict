@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:03:55Z",
+  "generatedAt": "2026-12-29T06:12:00Z",
   "observations": [
     {
       "availability": "NOT_AVAILABLE",
@@ -1854,6 +1854,22 @@
       "product": null,
       "purchaseConfirmed": false,
       "retailer": "QFC",
+      "source": "PUBLIC_WEB",
+      "sourceUrl": "https://pokemonmap.com/"
+    },
+    {
+      "availability": "NOT_AVAILABLE",
+      "confidence": 0.65,
+      "evidenceClass": "COMMUNITY_TIMESTAMPED",
+      "id": "e7bc9cb768bcc5b9e662fe02f80f6dad",
+      "locationText": "18805 State Route 2, Monroe, WA",
+      "machineId": null,
+      "machineMatchConfidence": 0.175,
+      "observedAt": "2026-12-29T01:00:43Z",
+      "postedAt": "2026-12-29T01:00:43Z",
+      "product": null,
+      "purchaseConfirmed": false,
+      "retailer": "Fred Meyer",
       "source": "PUBLIC_WEB",
       "sourceUrl": "https://pokemonmap.com/"
     }
